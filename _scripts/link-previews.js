@@ -1,12 +1,12 @@
 function hideTooltip(event) {
-    document.getElementById(event.target.pathname).style.display = "none";
+    document.getElementById(event.target.pathname.replace(/^\/web4/, '')).style.display = "none";
     // stopDrawing();
     // leaderline.hide("none");
     removeLine();
 }
 
 function showTooltip(event) {
-    document.getElementById(event.target.pathname).style.display = "block";
+    document.getElementById(event.target.pathname.replace(/^\/web4/, '')).style.display = "block";
     // resumeDrawing(event.target.id);
 
     // let a = document.getElementById(event.target.id);
